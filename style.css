@@ -255,5 +255,54 @@ footer p{
 section{
     padding:80px 6%;
 }
+}
+.page{
+    padding:140px 10% 80px;
+    min-height:100vh;
+}
 
+.page h1{
+    text-align:center;
+    color:#d4af37;
+    margin-bottom:40px;
+}
+
+.about-box{
+    background:#111;
+    padding:30px;
+    border:1px solid #d4af37;
+    border-radius:15px;
+    margin-top:25px;
+}
+
+.about-box h2{
+    color:#d4af37;
+    margin-bottom:15px;
+}
+
+.contact-form{
+    max-width:700px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    background:#111;
+    color:white;
+    border:1px solid #333;
+    padding:15px;
+    border-radius:10px;
+}
+
+.contact-form button{
+    background:#d4af37;
+    color:black;
+    border:none;
+    padding:15px;
+    border-radius:30px;
+    font-weight:bold;
+    cursor:pointer;
 }
